@@ -11,3 +11,37 @@
 body {
     font-family: 'Sixtyfour Convergence', sans-serif;
 }
+.site-header {
+    background-color: #333;
+    color: white;
+    padding: 1rem 0;
+    font-family: 'Sixtyfour Convergence', sans-serif;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ffca28;
+}
