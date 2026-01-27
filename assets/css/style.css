@@ -45,3 +45,28 @@ body {
 .nav-links a:hover {
     color: #ffca28;
 }
+.content {
+    padding: 40px 20px;
+    line-height: 1.6;
+}
+
+.hero {
+    text-align: center;
+    background: #f4f4f4;
+    padding: 50px;
+    border-radius: 8px;
+}
+
+.btn {
+    margin-top: 20px;
+    padding: 10px 25px;
+    background-color: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.btn:hover {
+    background-color: #555;
+}
