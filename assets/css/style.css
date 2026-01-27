@@ -11,3 +11,69 @@
 body {
     font-family: 'Sixtyfour Convergence', sans-serif;
 }
+.site-header {
+    background-color: #333;
+    color: white;
+    padding: 1rem 0;
+    font-family: 'Sixtyfour Convergence', sans-serif;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ffca28;
+}
+.content {
+    padding: 40px 20px;
+    line-height: 1.6;
+}
+
+.hero {
+    text-align: center;
+    background: #f4f4f4;
+    padding: 50px;
+    border-radius: 8px;
+}
+
+.btn {
+    margin-top: 20px;
+    padding: 10px 25px;
+    background-color: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.btn:hover {
+    background-color: #555;
+}
+.site-footer {
+    background-color: #222;
+    color: #888;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
